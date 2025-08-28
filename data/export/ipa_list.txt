@@ -1,0 +1,58 @@
+1	en	Rosemarie Eileen Butel	ɹˈoʊzmɚɹi ˈaɪliːn bjˈuːɾəl	data/audio/Rosemarie Eileen Butel.wav
+2	en	Isabella Compton	ˌɪseɪbˈɛlə kˈɑːmptən	data/audio/Isabella Compton.wav
+3	en	Josephine Catherine McLeod	dʒˈoʊsfiːn kˈæθɹɪn mək lˈaʊd	data/audio/Josephine Catherine McLeod.wav
+4	en	Laura May Anderson	lˈɔːɹə mˈeɪ ˈændɚsən	data/audio/Laura May Anderson.wav
+5	en	Augusta Bothma	ɔːɡˈʌstə bˈoʊθmə	data/audio/Augusta Bothma.wav
+6	en	Hayley Emma Copper	hˈeɪli ˈɛmə kˈɑːpɚ	data/audio/Hayley Emma Copper.wav
+7	en	Anna Rose Coutts-Trotter	ˈænɚ ɹˈoʊz kˈaʊtstɹˈɑːɾɚ	data/audio/Anna Rose Coutts-Trotter.wav
+8	en	Joanne Dalima	dʒoʊˈæn dˈælɪmə	data/audio/Joanne Dalima.wav
+9	en	Sabrina Jane Hoteit	sæbɹˈiːnə dʒˈeɪn hˈoʊɾɪt	data/audio/Sabrina Jane Hoteit.wav
+10	en	Junan Huang	dʒˈuːnən hwˈɑːŋ	data/audio/Junan Huang.wav
+11	en	Lucinda Dean Kennard	luːsˈɪndə dˈiːn kˈɛnɚd	data/audio/Lucinda Dean Kennard.wav
+12	en	Matthew James Kohler	mˈæθjuː dʒˈeɪmz kˈoʊlɚ	data/audio/Matthew James Kohler.wav
+13	en	Lara Barclay Wood	lˈɑːɹɹə bˈɑːɹkleɪ wˈʊd	data/audio/Lara Barclay Wood.wav
+14	en	Celine Yazbek	sˈɛlaɪn jˈæzbɛk	data/audio/Celine Yazbek.wav
+15	en	Rheanne Abuobeid	ɹˈiːn ɐbjˈuːoʊbˌɪd	data/audio/Rheanne Abuobeid.wav
+16	en	Sarah Louise Kirkby	sˈɛɹə luːwˈiːz kˈɜːkbi	data/audio/Sarah Louise Kirkby.wav
+17	en	Ella-Rose Smee	ˈɛlɚɹˈoʊz smˈiː	data/audio/Ella-Rose Smee.wav
+18	en	Teagan Annalise Vanderburg	tˈiːɡən ˈænəlˌaɪz vˈændɚbˌɜːɡ	data/audio/Teagan Annalise Vanderburg.wav
+19	en	Lachlan James Willingham	lˈætʃlən dʒˈeɪmz wˈɪlɪŋˌæm	data/audio/Lachlan James Willingham.wav
+20	en	Noa Zwikael	nˈoʊə zwˈɪkeɪl	data/audio/Noa Zwikael.wav
+21	en	Yasmin Ali	jˈæzmɪn ˈɑːli	data/audio/Yasmin Ali.wav
+22	en	Stephanie Andreou	stˈɛfəni ˈændɹɪˌuː	data/audio/Stephanie Andreou.wav
+23	en	Gabriel Morris Bass-Tracy	ɡˈæbɹiːəl mˈɔːɹɪs bˈeɪstɹˈeɪsi	data/audio/Gabriel Morris Bass-Tracy.wav
+24	en	Poppy Mae Beckett	pˈɑːpi mˈiː bˈɛkɪt	data/audio/Poppy Mae Beckett.wav
+25	en	Peter Roy Bernardo	pˈiːɾɚ ɹˈɔɪ bˈɜːnɚdˌoʊ	data/audio/Peter Roy Bernardo.wav
+26	en	Alexander Geoffrey Best	ˌælɪɡzˈændɚ dʒˈɛfɹi bˈɛst	data/audio/Alexander Geoffrey Best.wav
+27	en	Caitlin Jan Boyley	kˈeɪtlɪn dʒˈæn bˈɔɪli	data/audio/Caitlin Jan Boyley.wav
+28	en	Indiana Rose Brenac	ˌɪndiːˈænɚ ɹˈoʊz bɹˈɛnæk	data/audio/Indiana Rose Brenac.wav
+29	en	Leena Chahrouk	lˈiːnə tʃˈɑːɹaʊk	data/audio/Leena Chahrouk.wav
+30	en	Michelle Chan	mɪʃˈɛl tʃˈæn	data/audio/Michelle Chan.wav
+31	en	Rebecca Chen	ɹᵻbˈɛkə tʃˈɛn	data/audio/Rebecca Chen.wav
+32	en	Yu Ru Chen	jˈuː ɹˈuː tʃˈɛn	data/audio/Yu Ru Chen.wav
+33	en	Lisa Choi	lˈiːsə tʃˈɔɪ	data/audio/Lisa Choi.wav
+34	en	Ryan Minseo Choi	ɹˈaɪən mˈɪnsɪˌoʊ tʃˈɔɪ	data/audio/Ryan Minseo Choi.wav
+35	en	Olivia Rose Cramer-Roberts	ɑːlˈɪviə ɹˈoʊz kɹˈeɪmɚɹˈɑːbɚts	data/audio/Olivia Rose Cramer-Roberts.wav
+36	en	Angela Ellen Di Giacomo	ˈændʒələ ˈɛlən dˈaɪ dʒɐkˈoʊmoʊ	data/audio/Angela Ellen Di Giacomo.wav
+37	en	Claudia Di Mattia	klˈɔːdiə dˈaɪ mˈæɾiə	data/audio/Claudia Di Mattia.wav
+1	nl	Rosemarie Eileen Butel	rˌoːzəmaːrˈi ɛɪlˈeːn bytˈɛl	roh-zah-MAR-ee EYE-len byoo-el	data/audio/Rosemarie Eileen Butel.wav
+2	it	Isabella Compton	izabˈɛlla kˈompton	is-ah-bell-a compton	data/audio/Isabella Compton.wav
+3	en	Josephine Catherine McLeod	dʒˈoʊsfiːn kˈæθɹɪn mək lˈaʊd	Joe-soph-ine Kath-rin Mack-loid	data/audio/Josephine Catherine McLeod.wav
+4	en	Laura May Anderson	lˈɔːɹə mˈeɪ ˈændɚsən	Law-rah May And-er-sun	data/audio/Laura May Anderson.wav
+5	en	Augusta Bothma	ɔːɡˈʌstə bˈoʊθmə	aug-is-ta both-mah	data/audio/Augusta Bothma.wav
+6	en	Hayley Emma Copper	hˈeɪli ˈɛmə kˈɑːpɚ	Hay-lee Em-ma Cop-per	data/audio/Hayley Emma Copper.wav
+7	en	Anna Rose Coutts-Trotter	ˈænɚ ɹˈoʊz kˈaʊtstɹˈɑːɾɚ	An-nah Rohs Kow-tsts-Rot-ter	data/audio/Anna Rose Coutts-Trotter.wav
+8	id	Joanne Dalima	dʒoˈannə dalˈima	Jo-ann-a da-leema	data/audio/Joanne Dalima.wav
+9	de	Sabrina Jane Hoteit	zabɾˈiːnɑː jˈɑːnə hˈoːtaɪt	Sab-ree-nah Jayn Oh-tayt	data/audio/Sabrina Jane Hoteit.wav
+10	id	Junan Huang	dʒˈunan hˈuaŋ	joo-nahn hwahng	data/audio/Junan Huang.wav
+11	id	Lucinda Dean Kennard	lutʃˈinda dˈɛan kənnˈard	Loo-chin-dah Deen Ken-nurd	data/audio/Lucinda Dean Kennard.wav
+12	de	Matthew James Kohler	mˈatteːf jˈɑːməs kˈoːlɜ	mat-thew james ko-hler	data/audio/Matthew James Kohler.wav
+1	und	Rosemarie Eileen Butel	Rosemarie Eileen Butel	roh-z-mar-ee ee-leen boo-tel	data/audio/Rosemarie Eileen Butel.wav
+2	und	Isabella Compton	Isabella Compton	is-ah-bell  kaump-ton	data/audio/Isabella Compton.wav
+3	und	Josephine Catherine McLeod	Josephine Catherine McLeod	Joe-suh-fin KAY-trin MCK-lohd	data/audio/Josephine Catherine McLeod.wav
+4	und	Laura May Anderson	Laura May Anderson	Lor-ah  May  An-dur-son	data/audio/Laura May Anderson.wav
+5	und	Augusta Bothma	Augusta Bothma	aug-gus-ta  boh-thmah	data/audio/Augusta Bothma.wav
+6	und	Hayley Emma Copper	Hayley Emma Copper	Hay-lee Em-ma Kop-per	data/audio/Hayley Emma Copper.wav
+1	und	Rosemarie Eileen Butel	Rosemarie Eileen Butel	ROHZ-mah-reh EE-leen BOO-tel	data/audio/Rosemarie Eileen Butel.wav
+2	und	Isabella Compton	Isabella Compton	Iz-bell-uh Komptun	data/audio/Isabella Compton.wav
+3	und	Josephine Catherine McLeod	Josephine Catherine McLeod	JOE-seh-feen KAT-er-een MCKLOID	data/audio/Josephine Catherine McLeod.wav
